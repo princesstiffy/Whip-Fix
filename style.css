@@ -192,7 +192,7 @@ body {
     padding: 42px 0 52px;
     scrollbar-width: none;
     cursor: grab;
-    touch-action: pan-x;
+    touch-action: pan-x pan-y;
     overscroll-behavior-x: auto;
 }
 .service-scroll::-webkit-scrollbar { display: none; }
@@ -726,21 +726,23 @@ body {
     .hamburger.open span:nth-child(2) { opacity: 0; }
     .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-    .service-scroll { padding: 28px 0 40px; }
+    .service-scroll { padding: 40px 0 12px; }
     .service-cards { gap: 32px; padding-inline: 20px; }
     .service-card { width: 78vw; }
-    .service-img { height: 94vw; }
+    .service-img { height: 72vw; }
     .service-card:nth-child(1) { width: 66vw; }
-    .service-card:nth-child(1) .service-img { height: 105vw; }
-    .service-card:nth-child(2) { margin-top: 55px; }
+    .service-card:nth-child(1) .service-img { height: 78vw; }
+    .service-card:nth-child(2) { margin-top: 36px; }
     .service-card:nth-child(3) { width: 78vw; }
-    .service-card:nth-child(3) .service-img { height: 66vw; }
-    .service-card:nth-child(4) { width: 68vw; margin-top: 145px; }
-    .service-card:nth-child(4) .service-img { height: 88vw; }
-    .service-card:nth-child(5) { margin-top: 44px; }
-    .service-card:nth-child(6) { width: 78vw; margin-top: 110px; }
-    .service-card:nth-child(6) .service-img { height: 68vw; }
+    .service-card:nth-child(3) .service-img { height: 58vw; }
+    .service-card:nth-child(4) { width: 68vw; margin-top: 96px; }
+    .service-card:nth-child(4) .service-img { height: 68vw; }
+    .service-card:nth-child(5) { margin-top: 30px; }
+    .service-card:nth-child(6) { width: 78vw; margin-top: 72px; }
+    .service-card:nth-child(6) .service-img { height: 58vw; }
     .service-card h3, .service-card p { font-size: 17px; }
+
+    .services { margin-top: 0; }
 
     .footer-content { grid-template-columns: 1fr 1fr; gap: 30px 24px; }
     .footer-brand { grid-column: 1 / -1; }
