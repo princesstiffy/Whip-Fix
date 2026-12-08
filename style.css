@@ -59,14 +59,18 @@ body {
         gap: 24px;
     }
         .nav-links a {
-            color: var(--ink);
+            color: var(--blue);
             text-decoration: none;
             font-size: 20px;
         }
             .nav-links a:hover,
             .nav-links a.active {
-                color: var(--blue);
+                color: var(--paper);
             }
+        .contact-page .nav-links a:hover,
+        .contact-page .nav-links a.active {
+            color: var(--ink);
+        }
 
     .hamburger {
         display: none;
@@ -88,7 +92,7 @@ body {
 
 /* HOME - hero */
 #bg {
-    background-image: url('assets/images/placeholder.jpeg');
+    background-image: url('assets/images/car-edit.png');
     background-size: cover;
     background-position: center;
     height: 100vh;
@@ -112,10 +116,12 @@ body {
     .hero h1 {
         font-family: 'Muscle', sans-serif;
         font-size: clamp(80px, 10vw, 160px);
+        font-weight: 100;
+        -webkit-text-stroke-width: 2px;
         margin: 0 0 20px;
     }
-        .hero h1#blue-h1 { color: var(--blue); }
-        .hero h1#black-h1 { color: var(--ink); }
+        .hero h1#blue-h1 { color: var(--blue); -webkit-text-stroke-color: var(--paper); }
+        .hero h1#black-h1 { color: var(--ink); -webkit-text-stroke-color: var(--paper); }
     
     .hero .button {
         display: inline-block;
@@ -147,9 +153,10 @@ body {
 }
     .about-text h2 {
         font-size: clamp(60px, 9vw, 80px);
-        -webkit-text-stroke: 1px var(--ink);        
+        -webkit-text-stroke: 2px var(--ink);
         margin: 0 0 20px;
         font-family: 'Muscle', sans-serif;
+        font-weight: 100;
     }
     .about-text p {
         font-size: 16px;
@@ -252,6 +259,8 @@ body {
         font-size: clamp(60px, 9vw, 80px);
         margin: 0 0 20px;
         font-family: 'Muscle', sans-serif;
+        font-weight: 100;
+        -webkit-text-stroke: 2px var(--paper);
     }
         .services-text p {
             font-size: 16px;
@@ -288,6 +297,8 @@ body {
     margin: 0 0 18px;
     font-family: 'Muscle', sans-serif;
     font-size: clamp(48px, 8vw, 76px);
+    font-weight: 100;
+    -webkit-text-stroke: 2px var(--paper);
     line-height: 0.95;
 }
 .contact-text > p {
@@ -317,8 +328,9 @@ body {
         margin: 0 0 8px;
         font-size: 46px;
         font-family: 'Muscle', sans-serif;
+        font-weight: 100;
         color: var(--paper);
-        -webkit-text-stroke: 1px var(--ink);
+        -webkit-text-stroke: 2px var(--ink);
         text-transform: uppercase;
     }
     .form-intro {
@@ -428,7 +440,8 @@ body {
 }
 .submission-dialog h2 {
     margin: 0 0 12px;
-    font: 42px/1 'Muscle', sans-serif;
+    font: 100 42px/1 'Muscle', sans-serif;
+    -webkit-text-stroke: 2px var(--paper);
 }
 .submission-dialog-content > p:not(.submission-eyebrow) {
     margin: 0 0 28px;
@@ -642,6 +655,27 @@ body {
 }
 
 @media (max-width: 700px) {
+    .home-page .hero-heading {
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 32px;
+    }
+    .home-page .hero h1 {
+        margin-bottom: -20px;
+    }
+        #blue-h1 {
+            font-size: clamp(100px, 12vw, 120px);
+        }
+        #black-h1 {
+            margin-top: -20px;
+            font-size: clamp(130px, 15vw, 160px);
+        }
+    .home-page .hamburger span {
+        background: var(--paper);
+    }
+    .home-page .hamburger.open span {
+        background: var(--ink);
+    }
     .navbar { padding: 14px 20px; }
     .logo img { width: 150px; }
     .hamburger { display: block; }
@@ -673,6 +707,9 @@ body {
         width: 100%;
         box-sizing: border-box;
         padding: 14px 12px;
+    }
+    .home-page .nav-links a.active {
+        color: var(--ink);
     }
     .hamburger.open {
         position: fixed;
